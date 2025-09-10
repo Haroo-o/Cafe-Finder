@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Finder</title>
+    <link rel="stylesheet" href="cafe.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+    <script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-coffee"></i> Cafe Finder</h1>
+            <p><i class="fas fa-map-marker-alt"></i> Aesthet Your Aesthetics Like You Have Never Before</p>
+        </header>
+        
+        <div class="search-section">
+            <div class="search-container">
+                <div class="input-wrapper">
+                    <i class="fas fa-search input-icon"></i>
+                    <input type="text" id="locationInput" placeholder="Enter your location or use current location">
+                </div>
+                <button id="searchBtn">
+                    <i class="fas fa-search"></i>
+                    Find Cafes
+                </button>
+                <button id="currentLocationBtn">
+                    <i class="fas fa-crosshairs"></i>
+                    Use Current Location
+                </button>
+            </div>
+        </div>
+        
+        <div class="main-content full-map">
+            <div class="map-container">
+                <div id="map"></div>
+            </div>
+            
+            <div class="results-container hidden">
+                <h2><i class="fas fa-list"></i> Cafes Found</h2>
+                <div id="cafeList" class="cafe-list">
+                    <p class="placeholder">
+                        <i class="fas fa-coffee"></i><br>
+                        Enter a Location!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="cafe.js"></script>
+</body>
+</html>
